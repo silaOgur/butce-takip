@@ -1,0 +1,29 @@
+node_modules/
+.expo/
+dist/
+web-build/
+coverage/
+.npm-cache/
+npm-debug.log*
+.DS_Store
+*.tsbuildinfo
+
+# Yerel ortam ve imzalama dosyaları
+.env
+.env.*
+!.env.example
+.env.*.local
+*.db
+*.db-*
+*.sqlite
+*.sqlite3
+*.sqlite-*
+*.sqlite3-*
+*.jks
+*.keystore
+*.p12
+*.mobileprovision
+
+# Expo tarafından gerektiğinde üretilecek yerel projeler
+/android/
+/ios/
