@@ -48,13 +48,9 @@ src/
   tests/             # Para, tarih, sorgu ve kritik veri akışı kontrolleri
 ```
 
-## Nereden başlamalı?
+## Geliştirme durumu
 
-- [ROADMAP.md](ROADMAP.md): Küçük geliştirme görevleri, bağımlılıklar ve kabul senaryoları. G01, G02a, G02b ve G03 tamamlandı; sıradaki iş kullanıcı onayıyla **Faz 4 / G04**.
-- [SKILLS.md](SKILLS.md): Her göreve eşlik eden öğrenme ve küçük uygulama.
-- [ARCHITECTURE.md](ARCHITECTURE.md): Veri modeli, para/tarih kuralları, hesaplamalar ve ekranlar arası veri akışı.
-- [HANDOFF.md](HANDOFF.md): Gerçekleşen durum, sıradaki görev, girdiler ve doğrulama.
-- [AGENTS.md](AGENTS.md): Bu depoda çalışan kod asistanının çalışma kuralları.
+Proje iskeleti, banka hesabı ekleme ve elle işlem kaydı tamamlandı. Sıradaki geliştirme Ana Sayfa özetleri ve kategori dağılımlarıdır. Planlama ve çalışma belgeleri yalnız yerelde tutulur.
 
 ## Faz 1: dosyalar ve çalıştırma
 
@@ -86,7 +82,7 @@ npm start
 
 Uyumluluk kontrolü farklı sürüm önerirse `npx expo install --fix` ile düzeltip kontrolü ve tip kontrolünü tekrarla. Çıkan değişiklikleri package.json ve package-lock.json ile kaydet. `npm start` sonrasında SDK 58 ile uyumlu Expo Go üzerinden QR kodunu aç. Bilgisayar ve telefon aynı yerel ağda olmalı. Kurulu/erişilebilir simülatör varsa `npm run ios`, Android emülatör varsa `npm run android` kullanılabilir. expo-sqlite Faz 2’de kuruldu.
 
-Cihazda Ana Sayfa → menü → Gelir ve Gider Detayları → menü → Aylık Karşılaştırma → menü → Ana Sayfa akışını dene. Menü dışına dokunarak kapatmayı ve Android'de önce açık menüyü kapatma, sonra önceki ekrana dönme davranışını kontrol et. iOS'ta menüden sayfalara dönüşü dene. Kullandığın cihaz/platformu HANDOFF.md'ye kaydet.
+Cihazda Ana Sayfa → menü → Gelir ve Gider Detayları → menü → Aylık Karşılaştırma → menü → Ana Sayfa akışını dene. Menü dışına dokunarak kapatmayı ve Android'de önce açık menüyü kapatma, sonra önceki ekrana dönme davranışını kontrol et. iOS'ta menüden sayfalara dönüşü dene. Kontrolde kullandığın cihazı ve platformu not al.
 
 Son doğrulamalar: `npm install` başarılı; `npm ls --depth=0` bağımlılıkları doğruladı. `EXPO_NO_TELEMETRY=1 npx --no-install expo install --check` sonucu “Dependencies are up to date”; `npm run typecheck` geçti. iPhone 16 / iOS 18.3.1 üzerinde Expo Go ile uygulama açıldı. Ana Sayfa → Gelir ve Gider Detayları → Aylık Karşılaştırma → Ana Sayfa geçişleri, üç çizgili menünün açılması, menü dışında dokunarak kapatma ve sayfa seçilince kapanma doğrulandı. Android cihaz testi henüz yapılmadı.
 

@@ -27,3 +27,10 @@ npm-debug.log*
 # Expo tarafından gerektiğinde üretilecek yerel projeler
 /android/
 /ios/
+
+# Yalnız yerelde tutulan proje çalışma belgeleri
+/ROADMAP.md
+/HANDOFF.md
+/ARCHITECTURE.md
+/SKILLS.md
+/AGENTS.md
