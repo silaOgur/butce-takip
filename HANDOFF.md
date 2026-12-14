@@ -2,6 +2,8 @@
 
 ## Git hazırlığı — 14 Aralık 2026
 
+**Güncel sonuç:** GitHub girişi silaOgur hesabıyla tamamlandı. Kullanıcının açık talebiyle https://github.com/silaOgur/butce-takip herkese açık deposu oluşturuldu. origin bu depoya bağlandı; main dalı gönderildi ve origin/main takibi ayarlandı. Aşağıdaki bağlantı bekleme notları hazırlık aşamasının geçmiş kaydıdır. Uygulama veritabanları ve yerel ortam dosyaları gönderilmedi. Bu görevde uygulama testleri yeniden çalıştırılmadı; Faz 4 başlatılmadı.
+
 Yerel Git deposu main dalıyla oluşturuldu. İlk commit için mevcut kaynaklar, testler, kilit dosyası ve proje belgeleri hazırlandı. .gitignore; cihaz veritabanlarını, ortam değişkenlerini, imzalama dosyalarını, node_modules ve Expo önbelleğini dışlar. GitHub hesabı bağlantısı ve uzak depoya gönderim henüz doğrulanmadı. Bu işte uygulama kodu değişmedi; uygulama testleri tekrar çalıştırılmadı. Sonraki geliştirme görevi kullanıcı onayıyla Faz 4 / G04 olarak kalır.
 
 İlk yerel commit: 9b555ad (42 dosya). GitHub CLI kuruldu; gh auth status oturum bulunmadığını doğruladı. Tarayıcı üzerinden cihaz koduyla giriş başlatıldı; kullanıcının GitHub yetkilendirmesi bekleniyor. Uzak depo henüz eklenmedi, push yapılmadı. Commit dosya listesi ve yaygın gizli anahtar kalıpları kontrol edildi; eşleşme yoktu. git diff --cached --check mevcut iki dosyada dosya sonu boş satır uyarısı verdi; bu Git işi kapsamında uygulama kaynakları değiştirilmedi.
