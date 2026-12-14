@@ -4,6 +4,8 @@
 
 Yerel Git deposu main dalıyla oluşturuldu. İlk commit için mevcut kaynaklar, testler, kilit dosyası ve proje belgeleri hazırlandı. .gitignore; cihaz veritabanlarını, ortam değişkenlerini, imzalama dosyalarını, node_modules ve Expo önbelleğini dışlar. GitHub hesabı bağlantısı ve uzak depoya gönderim henüz doğrulanmadı. Bu işte uygulama kodu değişmedi; uygulama testleri tekrar çalıştırılmadı. Sonraki geliştirme görevi kullanıcı onayıyla Faz 4 / G04 olarak kalır.
 
+İlk yerel commit: 9b555ad (42 dosya). GitHub CLI kuruldu; gh auth status oturum bulunmadığını doğruladı. Tarayıcı üzerinden cihaz koduyla giriş başlatıldı; kullanıcının GitHub yetkilendirmesi bekleniyor. Uzak depo henüz eklenmedi, push yapılmadı. Commit dosya listesi ve yaygın gizli anahtar kalıpları kontrol edildi; eşleşme yoktu. git diff --cached --check mevcut iki dosyada dosya sonu boş satır uyarısı verdi; bu Git işi kapsamında uygulama kaynakları değiştirilmedi.
+
 ## Güncel durum — 14 Aralık 2026
 
 **Faz 1, Faz 2 ve Faz 3 (G01, G02a, G02b, G03) tamamlandı.** Expo/TypeScript iskeleti, üç boş ekran ve çekmece menü hazır. Uygulama iPhone 16 / iOS 18.3.1 simülatöründe açıldı; menüyle üç sayfaya geçiş, menüyü kapatma ve Ana Sayfa'ya dönüş gözle doğrulandı. Android cihaz/emülatör testi yapılmadı.
